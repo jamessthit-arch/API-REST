@@ -1,0 +1,14 @@
+C:\API-REST\Checkpoint1\bin\Debug\net10.0\Checkpoint1.exe
+C:\API-REST\Checkpoint1\bin\Debug\net10.0\Checkpoint1.deps.json
+C:\API-REST\Checkpoint1\bin\Debug\net10.0\Checkpoint1.runtimeconfig.json
+C:\API-REST\Checkpoint1\bin\Debug\net10.0\Checkpoint1.dll
+C:\API-REST\Checkpoint1\bin\Debug\net10.0\Checkpoint1.pdb
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\Checkpoint1.GeneratedMSBuildEditorConfig.editorconfig
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\Checkpoint1.AssemblyInfoInputs.cache
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\Checkpoint1.AssemblyInfo.cs
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\Checkpoint1.csproj.CoreCompileInputs.cache
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\Checkpoint1.dll
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\refint\Checkpoint1.dll
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\Checkpoint1.pdb
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\Checkpoint1.genruntimeconfig.cache
+C:\API-REST\Checkpoint1\obj\Debug\net10.0\ref\Checkpoint1.dll
